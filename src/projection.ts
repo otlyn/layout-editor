@@ -6,7 +6,7 @@ import {
   type LayoutEditorLayout,
   type LayoutEditorRow,
   type LayoutEditorTarget,
-} from "./layout"
+} from "./layout.js"
 
 export function placeItem(
   layout: LayoutEditorLayout,

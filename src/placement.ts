@@ -3,8 +3,8 @@ import {
   maxItems,
   type LayoutEditorLayout,
   type LayoutEditorTarget,
-} from "./layout"
-import { columnPitch } from "./geometry"
+} from "./layout.js"
+import { columnPitch } from "./geometry.js"
 
 export const slots = {
   root: "[data-layout-editor-root]",

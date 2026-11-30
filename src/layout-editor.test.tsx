@@ -5,7 +5,7 @@ import {
   LayoutEditor,
   type LayoutEditorLayout,
   type LayoutEditorRootProps,
-} from "./index"
+} from "./index.js"
 
 const initial: LayoutEditorLayout = [
   {

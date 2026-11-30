@@ -1,5 +1,5 @@
 import { useEffect, useRef, type MouseEvent } from "react"
-import { slots } from "../placement"
+import { slots } from "../placement.js"
 
 const entrySelector = "[data-layout-editor-tab-entry]"
 const interactive =

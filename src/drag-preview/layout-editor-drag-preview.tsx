@@ -4,10 +4,10 @@ import * as React from "react"
 import { createPortal } from "react-dom"
 import { useRender } from "@base-ui/react/use-render"
 import { mergeProps } from "@base-ui/react/merge-props"
-import { RootContext, usePart } from "../context"
-import { ownedElements, slots } from "../placement"
-import { columnPitch, itemSlot } from "../geometry"
-import { findRow } from "../layout"
+import { RootContext, usePart } from "../context.js"
+import { ownedElements, slots } from "../placement.js"
+import { columnPitch, itemSlot } from "../geometry.js"
+import { findRow } from "../layout.js"
 
 export type LayoutEditorDragPreviewState = {
   itemId: string | null

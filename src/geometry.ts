@@ -1,4 +1,4 @@
-import { columns, type LayoutEditorRow } from "./layout"
+import { columns, type LayoutEditorRow } from "./layout.js"
 
 export const columnPitch = (width: number, gap: number) =>
   (width + gap) / columns

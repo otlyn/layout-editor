@@ -1,6 +1,6 @@
 import { createContext, useContext } from "react"
-import type { useInteraction } from "./interaction"
-import type { LayoutEditorLayout, LayoutEditorRow } from "./layout"
+import type { useInteraction } from "./interaction.js"
+import type { LayoutEditorLayout, LayoutEditorRow } from "./layout.js"
 
 export const RootContext = createContext<
   | ({

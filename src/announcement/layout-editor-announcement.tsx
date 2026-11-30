@@ -3,7 +3,7 @@
 import { useRender } from "@base-ui/react/use-render"
 import { mergeProps } from "@base-ui/react/merge-props"
 import type { ReactElement } from "react"
-import { RootContext, usePart } from "../context"
+import { RootContext, usePart } from "../context.js"
 
 export type LayoutEditorAnnouncementProps = useRender.ComponentProps<"div">
 

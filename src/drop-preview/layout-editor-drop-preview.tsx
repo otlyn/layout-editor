@@ -3,8 +3,8 @@
 import * as React from "react"
 import { mergeProps } from "@base-ui/react/merge-props"
 import { useRender } from "@base-ui/react/use-render"
-import { RootContext, RowContext, usePart } from "../context"
-import { itemPosition, itemSlot } from "../geometry"
+import { RootContext, RowContext, usePart } from "../context.js"
+import { itemPosition, itemSlot } from "../geometry.js"
 
 export type LayoutEditorDropPreviewState = { itemId: string | null }
 

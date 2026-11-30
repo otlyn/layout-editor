@@ -6,7 +6,7 @@ import {
   resizeHeight,
   resizeWidth,
   type LayoutEditorLayout,
-} from "./layout"
+} from "./layout.js"
 
 const layout: LayoutEditorLayout = [
   {

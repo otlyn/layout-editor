@@ -1,19 +1,33 @@
 {
   "name": "@otlyn/layout-editor",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "author": "Otlyn Black",
   "license": "MIT",
   "type": "module",
-  "private": true,
   "repository": {
     "type": "git",
     "url": "git+https://github.com/otlyn/layout-editor.git"
   },
   "exports": {
-    ".": "./src/index.tsx",
-    "./layout": "./src/layout.ts"
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./layout": {
+      "types": "./dist/layout.d.ts",
+      "import": "./dist/layout.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
   },
   "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "prepack": "npm run build",
     "test": "pnpm test:browser",
     "test:browser": "vitest run",
     "lint": "eslint",

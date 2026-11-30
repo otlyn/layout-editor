@@ -4,7 +4,7 @@ import { useRender } from "@base-ui/react/use-render"
 import { mergeProps } from "@base-ui/react/merge-props"
 import { useContext } from "react"
 import type { ReactElement } from "react"
-import { ItemContext, RootContext, RowContext, usePart } from "../context"
+import { ItemContext, RootContext, RowContext, usePart } from "../context.js"
 
 const instructions =
   "Press Space or Enter to pick up or drop. Use arrow keys to choose a position, or Escape to cancel."

@@ -3,9 +3,9 @@
 import { useRender } from "@base-ui/react/use-render"
 import { mergeProps } from "@base-ui/react/merge-props"
 import type { ReactElement } from "react"
-import { RootContext, RowContext, usePart } from "../context"
-import { boundaryPosition } from "../geometry"
-import { maxHeight, minHeight, minSpan } from "../layout"
+import { RootContext, RowContext, usePart } from "../context.js"
+import { boundaryPosition } from "../geometry.js"
+import { maxHeight, minHeight, minSpan } from "../layout.js"
 
 export type LayoutEditorResizeHandleState = {
   orientation: "horizontal" | "vertical"

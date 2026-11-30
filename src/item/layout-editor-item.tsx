@@ -3,11 +3,11 @@
 import { useRender } from "@base-ui/react/use-render"
 import { mergeProps } from "@base-ui/react/merge-props"
 import type { ReactElement } from "react"
-import { ItemContext, RootContext, RowContext, usePart } from "../context"
-import type { LayoutEditorRow, LayoutEditorTarget } from "../layout"
-import { itemPosition, itemSlot } from "../geometry"
-import { displayedRow } from "../projection"
-import { useTabEntry } from "./use-tab-entry"
+import { ItemContext, RootContext, RowContext, usePart } from "../context.js"
+import type { LayoutEditorRow, LayoutEditorTarget } from "../layout.js"
+import { itemPosition, itemSlot } from "../geometry.js"
+import { displayedRow } from "../projection.js"
+import { useTabEntry } from "./use-tab-entry.js"
 
 export type LayoutEditorItemState = {
   dragging: boolean

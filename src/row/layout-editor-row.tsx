@@ -3,9 +3,9 @@
 import { useRender } from "@base-ui/react/use-render"
 import { mergeProps } from "@base-ui/react/merge-props"
 import type { ReactElement } from "react"
-import { RootContext, RowContext, usePart } from "../context"
-import { gridTracks } from "../geometry"
-import { displayedRow } from "../projection"
+import { RootContext, RowContext, usePart } from "../context.js"
+import { gridTracks } from "../geometry.js"
+import { displayedRow } from "../projection.js"
 
 export type LayoutEditorRowState = {
   resizing: boolean

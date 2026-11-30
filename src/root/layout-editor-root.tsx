@@ -3,10 +3,13 @@
 import * as React from "react"
 import { mergeProps } from "@base-ui/react/merge-props"
 import { useRender } from "@base-ui/react/use-render"
-import { RootContext } from "../context"
-import { useInteraction, type LayoutEditorChangeDetails } from "../interaction"
-import type { LayoutEditorLayout } from "../layout"
-import { slots } from "../placement"
+import { RootContext } from "../context.js"
+import {
+  useInteraction,
+  type LayoutEditorChangeDetails,
+} from "../interaction.js"
+import type { LayoutEditorLayout } from "../layout.js"
+import { slots } from "../placement.js"
 
 const emptyLayout: LayoutEditorLayout = []
 const compactQuery = "(width < 48rem)"

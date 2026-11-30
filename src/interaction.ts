@@ -1,6 +1,6 @@
 import * as React from "react"
 import { flushSync } from "react-dom"
-import { columnPitch } from "./geometry"
+import { columnPitch } from "./geometry.js"
 import {
   findRow,
   resizeHeight,
@@ -8,15 +8,15 @@ import {
   type LayoutEditorLayout,
   type LayoutEditorRow,
   type LayoutEditorTarget,
-} from "./layout"
+} from "./layout.js"
 import {
   describeTarget,
   keyboardTarget,
   ownedElements,
   pointerTarget,
   slots,
-} from "./placement"
-import { placeItem, projectDrop } from "./projection"
+} from "./placement.js"
+import { placeItem, projectDrop } from "./projection.js"
 
 type Point = { x: number; y: number }
 type ItemLocation = Extract<LayoutEditorTarget, { rowId: string }>

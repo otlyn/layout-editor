@@ -11,7 +11,8 @@ visual styles, and persistence.
 npm install @otlyn/layout-editor
 ```
 
-React and React DOM `^19.2.0` are peer dependencies.
+The package ships as ES modules with TypeScript declarations. React and
+React DOM `^19.2.0` are peer dependencies.
 
 ## Quick start
 
