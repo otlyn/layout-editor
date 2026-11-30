@@ -1,6 +1,8 @@
 {
   "name": "@otlyn/layout-editor",
   "version": "0.0.0",
+  "author": "Otlyn Black",
+  "license": "MIT",
   "type": "module",
   "private": true,
   "repository": {

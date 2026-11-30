@@ -127,3 +127,7 @@ forward Tab focuses that control, or the drag handle if it is unavailable.
 
 Use `insertItem` and `removeItem` to update a layout without mutating it.
 Import these helpers and the grid constants from `@otlyn/layout-editor/layout`.
+
+## License
+
+[MIT](./LICENSE) © Otlyn Black.
